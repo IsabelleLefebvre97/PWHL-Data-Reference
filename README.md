@@ -1015,6 +1015,8 @@ https://lscluster.hockeytech.com/download.php?client_code=pwhl&file_path=daily-r
 https://lscluster.hockeytech.com/media/pwhl/pwhl/index.php?step=4&sub=9&format=HTML&season_id=5&team=3
 ```
 
+Please note that the "Result" column only includes `W`, `OTL`, `SOL`, and `L`, not `OTW` or `SOW`. All `OTW` and `SOW` are marked as `W`. I am not sure if this has to do with the fact that in the NHL, `W`, `OTW`, and `SOW` are all worth the same amount (2 points), but in the PWHL, `W` is worth 3 points. Instead, please reference the "Record" column, which contains an updated record after each game in the format `"W-OTW/SOW-OTL/SOL-L"`. 
+
 #### Player Game by Game
 
 - **Endpoint**: `media/pwhl/pwhl/index.php`
